@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Sentinel Light default icon">
+  <rect width="128" height="128" rx="24" fill="#090b0f"/>
+  <rect x="30" y="25" width="68" height="78" rx="9" fill="none" stroke="#e8edf5" stroke-width="6"/>
+  <path d="M42 46h44M42 64h44M42 82h27" stroke="#8f98a8" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="83" cy="82" r="5" fill="#8f98a8"/>
+</svg>

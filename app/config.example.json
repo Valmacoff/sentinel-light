@@ -1,0 +1,13 @@
+{
+  "bind_host": "auto",
+  "port": 8088,
+  "network_interface": "auto",
+  "refresh_interval_seconds": 12,
+  "uptime_kuma": {
+    "base_url": "http://127.0.0.1:3001",
+    "status_page_slug": ""
+  },
+  "services": [],
+  "cookie_secure": false,
+  "allowed_hosts": []
+}

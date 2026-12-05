@@ -1,0 +1,42 @@
+[Unit]
+Description=VALMAC Sentinel Light (self-hosted read-only monitoring)
+After=network.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=valmacdash
+Group=valmacdash
+WorkingDirectory=/opt/valmac-dashboard
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=VALMAC_CONFIG_PATH=/var/lib/valmac-dashboard/config.json
+ExecStart=/usr/bin/python3 /opt/valmac-dashboard/server.py
+Restart=on-failure
+RestartSec=3
+UMask=0077
+StateDirectory=valmac-dashboard
+StateDirectoryMode=0750
+NoNewPrivileges=true
+CapabilityBoundingSet=
+AmbientCapabilities=
+PrivateTmp=true
+ProtectSystem=strict
+ProtectProc=invisible
+ProtectHome=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+ProtectHostname=true
+ProtectClock=true
+ProtectKernelLogs=true
+RestrictRealtime=true
+RestrictNamespaces=true
+RestrictSUIDSGID=true
+LockPersonality=true
+SystemCallArchitectures=native
+MemoryDenyWriteExecute=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+ReadWritePaths=/var/lib/valmac-dashboard
+
+[Install]
+WantedBy=multi-user.target

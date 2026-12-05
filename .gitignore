@@ -1,0 +1,29 @@
+# Per-install state and secrets
+app/config.json
+app/assets/valmac-logo.jpg
+custom-logo.png
+custom-logo.jpg
+custom-logo.webp
+DATA/
+data/
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+admin-password
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Local build artifacts
+dist/
+*.zip
+*.bundle
+.DS_Store
+Thumbs.db
